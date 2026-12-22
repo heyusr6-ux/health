@@ -1,12 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "outputDirectory": ".",
+  "outputDirectory": "apps/site",
   "cleanUrls": false,
-  "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/HELP%20WHEN%20SICK%20%E2%80%93%20Design%20System%20%26%20Home%20Dashboard.html"
-    }
-  ]
+  "trailingSlash": false
 }
