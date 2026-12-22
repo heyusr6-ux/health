@@ -1,28 +1,19 @@
 # Implementation status
 
-## Source design
-- Original source: `HELP WHEN SICK – Design System & Home Dashboard.html`
-- The bundle contains 49 embedded HTML screens.
-- Preserve the supplied source as the visual authority; do not replace it with a generic template.
-- Extract each embedded page and its required assets into a traceable reference directory before porting components.
+## Current delivery
+- Preserved the existing dashboard as the initial web workspace.
+- Added navigation entry points and locally persisted demo workflows for Family Health Vault, Medicine Stock, Follow-up Planner, Emergency Medical ID, Vaccine Tracker, Caregiver Dashboard, and Health Report Notes.
+- Medicine dose toggles persist in browser local storage.
+- Responsive layouts reuse the existing dashboard's visual tokens and component styling.
 
-## Web foundation
-- [x] Responsive dashboard shell
-- [x] Navigation rail and mobile navigation toggle
-- [x] Health overview cards
-- [x] Medicine schedule interaction prototype
-- [x] Weekly activity visual
-- [x] Quick-access feature entry points
-- [ ] Exact screen-by-screen parity review against the 49 supplied screens
-- [ ] Extract and commit original 49 HTML screens and bundled assets
-- [ ] Connect screens to real API and persistent data
+## Important boundaries
+- These are frontend prototypes with browser-local demo data only.
+- No patient data is sent to a backend; authentication, encrypted storage, permissions, audit logging, and server APIs are not yet implemented.
+- Clinical interpretation, diagnosis, prescribing, and dosage changes are intentionally excluded.
+- The original 49-screen source bundle is inventoried but not yet imported as individual source files. It remains the design-preservation task before claiming full source migration.
 
-## Next implementation sequence
-1. Preserve and extract all original screens/assets.
-2. Map design tokens, typography, spacing, icons, and reusable patterns.
-3. Build navigation and responsive routes for every original screen.
-4. Add Family Health Vault, Health Trends, medicine stock, follow-ups, Emergency Medical ID, caregiver dashboard, report explainer, vaccine tracker, and related modules in the same design language.
-5. Add secure API integration, accessibility, automated tests, and production checks.
-
-## Product safety
-The assistant is informational, not a diagnosis or prescription service. Emergency symptoms must be routed to local emergency services and qualified clinicians. Medicine dose changes must never be recommended by the AI.
+## Next engineering steps
+1. Import and validate all 49 source screens and their embedded assets.
+2. Build a shared route and component layer without changing the source screen visual identity.
+3. Add backend API, database schema, authentication, consent, and role-based access.
+4. Replace local demo persistence with secure APIs and add automated tests.
