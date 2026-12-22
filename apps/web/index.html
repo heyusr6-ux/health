@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b4a">
+  <meta name="description" content="HELP WHEN SICK — your everyday health companion.">
+  <title>HELP WHEN SICK · Health dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">+</span><span>HELP WHEN<br><b>SICK</b></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav">
+        <a class="nav-link active" href="#overview"><span>⌂</span> Overview</a>
+        <a class="nav-link" href="#medicines"><span>◷</span> My medicines</a>
+        <a class="nav-link" href="#appointments"><span>▣</span> Appointments</a>
+        <a class="nav-link" href="#reports"><span>▤</span> Health records</a>
+        <a class="nav-link" href="#family"><span>♧</span> Family care</a>
+      </nav>
+      <div class="side-label second">HEALTH SERVICES</div>
+      <nav class="nav">
+        <a class="nav-link" href="#doctors"><span>✚</span> Find a doctor</a>
+        <a class="nav-link" href="#pharmacy"><span>⌂</span> Pharmacy finder</a>
+        <a class="nav-link" href="#blood"><span>♡</span> Blood donors</a>
+        <a class="nav-link" href="#assistant"><span>✧</span> AI health assistant</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-icon">?</div><div><b>Need help?</b><small>We're here for you</small></div><span class="arrow">↗</span></div>
+    </aside>
+    <main class="main" id="overview">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Toggle navigation">☰</button><div class="crumb">My health <span>/</span> Overview</div><div class="top-actions"><button class="icon-btn" aria-label="Notifications">♧<i></i></button><div class="profile"><div class="avatar">AR</div><div><b>Welcome back</b><small>Your health space</small></div><span>⌄</span></div></div></header>
+      <section class="content">
+        <div class="welcome-row"><div><div class="eyebrow">MONDAY, YOUR HEALTH MATTERS</div><h1>Good morning<span>,</span> Alex</h1><p>Small steps today make a healthier tomorrow.</p></div><button class="primary-btn" id="checkinBtn">＋ Daily check-in</button></div>
+        <div class="alert-card"><div class="alert-symbol">✦</div><div><b>Stay on top of your health</b><p>Your daily check-in and medicine routine are ready.</p></div><button class="text-btn" id="startCheckin">Get started <span>→</span></button></div>
+        <div class="section-heading"><div><h2>Your health at a glance</h2><p>A simple overview of your recent activity.</p></div><button class="quiet-btn">Last 7 days⌄</button></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Medicine adherence</span><span class="stat-icon mint">◷</span></div><strong>86<span>%</span></strong><div class="progress"><i style="width:86%"></i></div><small>On track · Keep it up</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Upcoming appointments</span><span class="stat-icon blue">▣</span></div><strong>02</strong><div class="stat-note">Next visit in <b>3 days</b></div><small>One follow-up pending</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Health records</span><span class="stat-icon peach">▤</span></div><strong>12</strong><div class="stat-note">Your records, organised</div><small>Last updated recently</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Family members</span><span class="stat-icon lilac">♧</span></div><strong>03</strong><div class="stat-note">Care in one place</div><small>Family care is active</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <section class="panel medicine-panel" id="medicines"><div class="panel-heading"><div><h2>Medicine schedule</h2><p>Your next doses for today</p></div><a href="#medicines">View all →</a></div><div class="dose"><div class="pill-icon">✚</div><div class="dose-info"><b>Vitamin D3</b><small>After breakfast · 1 tablet</small></div><span class="time">09:00 AM</span><button class="dose-state done" data-dose>Taken ✓</button></div><div class="dose"><div class="pill-icon capsule">◒</div><div class="dose-info"><b>Daily supplement</b><small>After lunch · 1 capsule</small></div><span class="time">02:00 PM</span><button class="dose-state" data-dose>Mark taken</button></div><div class="dose"><div class="pill-icon drop">◉</div><div class="dose-info"><b>Evening medicine</b><small>After dinner · As prescribed</small></div><span class="time">08:30 PM</span><button class="dose-state" data-dose>Mark taken</button></div><div class="panel-foot">Medicine reminders are stored on your device when supported.</div></section>
+          <section class="panel activity-panel"><div class="panel-heading"><div><h2>Weekly activity</h2><p>Your consistency this week</p></div><span class="trend">↗ 12%</span></div><div class="chart" aria-label="Weekly activity chart"><div class="chart-y"><span>100</span><span>75</span><span>50</span><span>25</span></div><div class="chart-bars"><div><i style="height:58%"></i><small>Mon</small></div><div><i style="height:76%"></i><small>Tue</small></div><div><i style="height:66%"></i><small>Wed</small></div><div><i style="height:88%"></i><small>Thu</small></div><div><i style="height:72%"></i><small>Fri</small></div><div><i style="height:94%"></i><small>Sat</small></div><div><i style="height:80%"></i><small>Sun</small></div></div></div></section>
+        </div>
+        <div class="section-heading lower"><div><h2>Quick access</h2><p>Helpful tools, all in one place.</p></div></div>
+        <div class="quick-grid"><a href="#reports" class="quick-card"><span class="quick-icon mint">▤</span><b>Upload a report</b><small>Keep health records together</small><span class="quick-arrow">↗</span></a><a href="#doctors" class="quick-card"><span class="quick-icon blue">✚</span><b>Find a doctor</b><small>Explore verified professionals</small><span class="quick-arrow">↗</span></a><a href="#assistant" class="quick-card"><span class="quick-icon lilac">✧</span><b>Ask health assistant</b><small>Understand health information</small><span class="quick-arrow">↗</span></a><a href="#family" class="quick-card"><span class="quick-icon peach">♡</span><b>Family health vault</b><small>Organise care for loved ones</small><span class="quick-arrow">↗</span></a></div>
+        <footer>HELP WHEN SICK <span>·</span> Your health, thoughtfully organised.</footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body></html>
